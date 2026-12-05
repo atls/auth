@@ -1,6 +1,11 @@
 {
   "name": "@atls/kratos-session",
   "version": "0.0.3",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/auth.git",
+    "directory": "packages/kratos-session"
+  },
   "license": "BSD 3-Clause",
   "type": "module",
   "main": "src/index.ts",
