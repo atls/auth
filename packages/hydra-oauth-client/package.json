@@ -3,6 +3,11 @@
   "version": "0.0.2",
   "license": "BSD 3-Clause",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/auth.git",
+    "directory": "packages/hydra-oauth-client"
+  },
   "main": "src/index.ts",
   "files": [
     "dist"
